@@ -1,0 +1,48 @@
+{
+ "repo": "17000-trees-apis-for-agents-by-agentpopulation",
+ "title": "Trees API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 17672,
+ "unique_urls": 17672,
+ "services": 3224,
+ "formats": {
+  "xml": 107,
+  "json": 17201,
+  "geojson": 268,
+  "csv": 96
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 9833,
+  "Government & Open Data": 4911,
+  "Environment": 1018,
+  "Transport & Mobility": 832,
+  "Hydrology & Oceans": 321,
+  "Statistics & Economy": 183,
+  "Hazards": 133,
+  "Science": 124,
+  "Weather & Climate": 106,
+  "Health": 102,
+  "Energy": 60,
+  "Maritime": 24,
+  "Aviation": 18,
+  "Finance": 7
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `tree, trees, canopy`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Trees_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 17672
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
